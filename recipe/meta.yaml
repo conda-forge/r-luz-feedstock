@@ -3,7 +3,7 @@
 
 package:
   name: r-luz
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cc4d942663e03a477a81a2ad5d0d29e8fa6b35d8f0002207bfebf3a4c1587047
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
